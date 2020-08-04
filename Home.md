@@ -39,6 +39,8 @@ Pentru articularea cuvintelor venite din limba engleză, `buffer-ul` sau `buffer
 
 Deci bufferul, serverul, targetul, Internetul, linkul, Washingtonul, headingul, bulletul, commitul. Dar show-ul, Bruxelles-ul, hobby-ul, branch-ul.
 
+Pentru folosirea diacriticelor, recomandăm folosirea [layoutul de tastatură "Romanian (Programmers)"](http://kbdlayout.info/KBDROPR/). Atenție la folosirea diacriticelor de tip comma-below, **nu** cedilla-below, așa cum e indicat [aici](https://ro.wikipedia.org/wiki/Wikipedia:Diacritice#Caracterele_%C8%98_%C8%99i_%C8%9A). Detalii despre diacritice și configurarea și folosirea lor: https://ro.wikipedia.org/wiki/Wikipedia:Diacritice
+
 # Ghid de folosire Git / GitHub
 
 Nu facem commit în branch-ul `master`. Facem un branch separat, facem commituri acolo și apoi creăm pull request. După ce pull requestul este recenzat, se face merge în branch-ul `master`.
