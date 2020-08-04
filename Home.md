@@ -43,7 +43,7 @@ Nu facem commit în branch-ul `master`. Facem un branch separat, facem commituri
 
 Pentru fiecare pull request vor fi (cel puțin) **doi** recenzori.
 
-Folosim GitHub flow (branch, pull request, merge) pentru adăugarea de conținut prin Git / Github: https://guides.github.com/introduction/flow/
+Folosim GitHub flow (branch, pull request, merge) pentru adăugarea de conținut prin Git / GitHub: https://guides.github.com/introduction/flow/
 
 Modelul colaborativ GitHub detaliat (issues, pull request): https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests
 
