@@ -35,9 +35,17 @@ Pentru articularea cuvintelor venite din limba engleză, `buffer-ul` sau `buffer
 2. Când finala se pronunță diferit în limba română. Show (șou). DOOM recomandă articularea cu cratimă: show-uri. Simplu.
 3. Dacă cei doi termeni se se scriu și de citesc identic (blog, spam, link, stick), articularea englezismului se face fără cratimă. Blogul, spamul, linkul, stickul. Nu există nici un motiv să fie altfel.
 
-Deci bufferul, serverul, targetul, Internetul, linkul, Washingtonul, headingul, bulletul. Dar show-ul, Bruxelles-ul, hobby-ul.
+Deci bufferul, serverul, targetul, Internetul, linkul, Washingtonul, headingul, bulletul, commitul. Dar show-ul, Bruxelles-ul, hobby-ul, branch-ul.
 
 # Ghid de folosire Git / GitHub
+
+Nu facem commit în branch-ul `master`. Facem un branch separat, facem commituri acolo și apoi creăm pull request. După ce pull requestul este recenzat, se face merge în branch-ul `master`.
+
+Pentru fiecare pull request vor fi (cel puțin) **doi** recenzori.
+
+Folosim GitHub flow (branch, pull request, merge) pentru adăugarea de conținut prin Git / Github: https://guides.github.com/introduction/flow/
+
+Modelul colaborativ GitHub detaliat (issues, pull request): https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests
 
 Scriem mesajele de commit în limba engleză.
 
@@ -45,4 +53,4 @@ Mesajele din pull request-uri le scriem în limba în care este scris conținutu
 
 Pentru a scrie mesaje bun de commit în Git: https://chris.beams.io/posts/git-commit/
 
-Pentru bune prectici de folosire Git: https://techblog.rosedu.org/git-good-practices.html
+Pentru bune practici de folosire Git: https://techblog.rosedu.org/git-good-practices.html
