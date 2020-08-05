@@ -9,8 +9,8 @@ Folosim resursele de mai jos ca documentare pentru Restructured Test și ghiduri
 Pentru headinguri, așa e descris și în documentație ([[1]](https://documentation-style-guide-sphinx.readthedocs.io/en/latest/style-guide.html#headings), [[2]](https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#headings)), folosim:
 * _parts_ (`#####`): nu avem ceva clar, probabil partea 1 pentru utilizatori obișnuiți și partea 2 pentru utilizatori administrativi. Dar aș lăsa-o deoparte, deci pe moment nu avem nimic cu `#####` (deasupra **și** dedesubt).
 * _chapters_ (`*****`): fiecare laborator este un capitol, fiecare dintre noi lucrează acum la un capitol. Pe moment, nu avem un fișier destinat unui capitol în care să includem apoi secțiunile acestuia. Poate va fi cazul. Dar pe moment nu avem nimic cu `*****` (deasupra **și** dedesubt).
-* _sections_ (`=====`): fiecare fișier pe care l-am făcut noi cu secțiuni va intra aici. Este, în forma curentă de implementare, cel mai top-level nivel de indentare. Se pune **doar dedesubt**.
-* celelalte (_subsections_, _subsubsections_, _paragraphs_) vin după cum e nevoie. Aș pune fiecare exercițiu / activitate (poate fi tutorial, breviar) ca _subsection_ și dacă are subpuncte _subsubsection_. Nu văd pe moment unde ar intra _paragraph_; poate la un subpunct vrem să separăm anumite idei. Se pun **doar dedesubt**.
+* _sections_ (`=====`): fiecare fișier pe care l-am făcut noi cu secțiuni va intra aici. Este, în forma curentă de implementare, cel mai top-level nivel de indentare. Se pune **doar dedesubt**. O secțiune cuprinde un subiect al laboratorului.
+* celelalte (_subsections_, _subsubsections_, _paragraphs_) vin după cum e nevoie. Se pun **doar dedesubt**.
 
 ## Scrierea și formatarea conținutului
 
@@ -31,6 +31,12 @@ Pentru numerale, folosim forma literală doi, trei, patru, cinci în loc de 2, 3
 Nu facem în editor limitarea numărului de caractere ale unei linii. Fiecare propoziție va fi scrisă în editor pe o linie nouă. În felul acesta, orice modificare a unei propoziții va afecta o singură linie din fișierul sursă, nu mai multe linii / un paragraf.
 
 Subsecțiunile (`-----`) le vom numerota cu numere urmate de punct. De exemplu: `1. Pornirea unei aplicații`, `2. Repornirea unei aplicații`, `3. Închiderea unei aplicații`. Subsubsecțiunile (`^^^^^`) le vom numerota cu litere urmate de punct. De exemplu `a. Pornirea unei aplicații în mediul grafic`, `b. Pornirea unei aplicații în linia de comandă`, `c. Pornirea unei aplicații în background`. Nu numerotăm secțiunile (`=====`) sau paragrafele (`"""""`).
+
+ De principiu folosim subsecțiuni pentru a agrega activități (tutoariale, exerciții, întrebări) din același registru și subsubsecțiuni pentru fiecare idee de activitate. Dacă obiectivul de activitate are mai multe subpuncte, se pot folosi paragrafe.
+
+Două exemple de formatare:
+1. Secțiunea `Rularea aplicațiilor` are subsecțiunea `1. Aplicații și procese` care agregă activități care se referă la procese. Subsubsecțiunea `b. Afișarea proceselor după anumite atribute` este activitatea efectivă. Aceasta este cuprinsă dintr-un scurt breviar despre atributele unui proces, un tutorial / demo și două exerciții (de făcut de cititor). Exercițiile se găsesc în paragrafele `Selectarea proceselor după procesul părinte` și `Selectarea proceselor care aparțin unui utilizator`.
+2. Secțiunea `Folosirea eficientă a browserului` are subsecțiunea `1. Scurtături de tastatură` care agregă activități care se referă la scurtături de tastatură în folosirea browserului. Subsubsecțiunea `c. Navigarea taburilor deschise` este activitatea efectivă. Aceasta conține tutoriale de navigare între taburi diferite ale browserului. Nefiind exerciții, subsecțiunea nu conține paragrafe.
 
 ## Limba română și limba engleză
 
