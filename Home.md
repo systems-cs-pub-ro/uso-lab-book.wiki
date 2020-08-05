@@ -45,13 +45,10 @@ Pentru folosirea diacriticelor, recomandăm folosirea [layoutul de tastatură "R
 
 # Ghid de folosire Git / GitHub
 
-Nu facem commit în branch-ul `master`. Facem un branch separat, facem commituri acolo și apoi creăm pull request. După ce pull requestul este recenzat, se face merge în branch-ul `master`.
-
-Pentru fiecare pull request vor fi (cel puțin) **doi** recenzori.
-
-Folosim GitHub flow (branch, pull request, merge) pentru adăugarea de conținut prin Git / GitHub: https://guides.github.com/introduction/flow/
-
-Modelul colaborativ GitHub detaliat (issues, pull request): https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests
+Pentru primii pași și bune practici în Git, recomandăm:
+* tutorialul Git Immersion: https://gitimmersion.com/
+* tutorialul Atlassian: https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud
+* blog postul de pe ROSEdu Techblog: https://techblog.rosedu.org/git-good-practices.html
 
 Scriem mesajele de commit în limba engleză.
 
@@ -59,4 +56,14 @@ Mesajele din pull request-uri le scriem în limba în care este scris conținutu
 
 Pentru a scrie mesaje bun de commit în Git: https://chris.beams.io/posts/git-commit/
 
-Pentru bune practici de folosire Git: https://techblog.rosedu.org/git-good-practices.html
+E opțională folosirea opțiunii `-s` / `--signoff` când facem un commit.
+
+Nu facem commit în branch-ul `master`. Facem un branch separat, facem commituri acolo și apoi creăm pull request. După ce pull requestul este recenzat, se face merge în branch-ul `master`.
+
+Folosim GitHub flow (branch, pull request, merge) pentru adăugarea de conținut prin Git / GitHub: https://guides.github.com/introduction/flow/
+
+Modelul colaborativ GitHub detaliat (issues, pull request): https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests
+
+Pentru fiecare pull request vor fi (cel puțin) **doi** recenzori.
+
+În mod obișnuit commiturile din fiecare pull request vor fi comasate (_squashed_) într-un singur commit. Folosim rebase pentru pull requesturi, nu merge, ca să avem o "linie" de commituri, fără commituri de merge (_merge commits_).
