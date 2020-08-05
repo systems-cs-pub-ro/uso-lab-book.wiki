@@ -30,6 +30,8 @@ Pentru numerale, folosim forma literală doi, trei, patru, cinci în loc de 2, 3
 
 Nu facem în editor limitarea numărului de caractere ale unei linii. Fiecare propoziție va fi scrisă în editor pe o linie nouă. În felul acesta, orice modificare a unei propoziții va afecta o singură linie din fișierul sursă, nu mai multe linii / un paragraf.
 
+Subsecțiunile (`-----`) le vom numerota cu numere urmate de punct. De exemplu: `1. Pornirea unei aplicații`, `2. Repornirea unei aplicații`, `3. Închiderea unei aplicații`. Subsubsecțiunile (`^^^^^`) le vom numerota cu litere urmate de punct. De exemplu `a. Pornirea unei aplicații în mediul grafic`, `b. Pornirea unei aplicații în linia de comandă`, `c. Pornirea unei aplicații în background`. Nu numerotăm secțiunile (`=====`) sau paragrafele (`"""""`).
+
 ## Limba română și limba engleză
 
 Nu suntem absurzi în folosirea limbii române. Acolo unde nu avem un echivalent, sau avem un echivalent forțat, folosim limba română. Folosim wireless, firewall, target, repository, commit, pull request, branch, browser, nu folosim zid de foc, depozit, cerere de tragere, ramură, navigator sau alte minuni. Acolo unde se poate folosim limba română: putem folosi fără fir în loc de wireless, dar aș lăsa loc pentru ambele; la fel nucleu și kernel. Dar compilator, nu compiler, regulă nu rule, adresă IP nu IP address, client web nu web client.
