@@ -24,15 +24,15 @@ Să evităm folosirea bulleturilor. Să fie literale (fraze, paragrafe) enunțur
 
 Începem o activitate cu descrierea obiectivului. Să fie clar cititorului la ce este utilă activitatea, unde vrem să ajungem.
 
-Folosim persoana 1 plural pentru tutoriale și activități care intră în categoria "ținut de mânuță": "descărcam aplicația", "testăm conectivitatea", "compilăm programul". Folosim persoana a 2-a plural pentru exercții și activități care trebuie să fie făcute de cititor individual, fără a fi "ținut de mânuță": "instalați aplicați", "realizați conectivitatea", "compilați programul".
+Folosim persoana 1 plural pentru tutoriale și activități care intră în categoria "ținut de mânuță": "descărcam aplicația", "testăm conectivitatea", "compilăm programul". Folosim persoana a 2-a plural pentru exerciții și activități care trebuie să fie făcute de cititor individual, fără a fi "ținut de mânuță": "instalați aplicați", "realizați conectivitatea", "compilați programul".
 
-Pentru numerale, folosim forma literală doi, trei, patru, cinci în loc de 2, 3, 4, 5 pentru numere de o singură cifră și forma numerică pentru numere de două sau mai multe cifre: 10, 69, 666, 8080 în loc de zece, șaizeci și nouă, șase suste șaizeci și șase, opt mii optzeci.
+Pentru numerale, folosim forma literală doi, trei, patru, cinci în loc de 2, 3, 4, 5 pentru numere de o singură cifră și forma numerică pentru numere de două sau mai multe cifre: 10, 69, 666, 8080 în loc de zece, șaizeci și nouă, șase sute șaizeci și șase, opt mii optzeci.
 
 Nu facem în editor limitarea numărului de caractere ale unei linii. Fiecare propoziție va fi scrisă în editor pe o linie nouă. În felul acesta, orice modificare a unei propoziții va afecta o singură linie din fișierul sursă, nu mai multe linii / un paragraf.
 
 Subsecțiunile (`-----`) le vom numerota cu numere urmate de punct. De exemplu: `1. Pornirea unei aplicații`, `2. Repornirea unei aplicații`, `3. Închiderea unei aplicații`. Subsubsecțiunile (`^^^^^`) le vom numerota cu litere urmate de punct. De exemplu `a. Pornirea unei aplicații în mediul grafic`, `b. Pornirea unei aplicații în linia de comandă`, `c. Pornirea unei aplicații în background`. Nu numerotăm secțiunile (`=====`) sau paragrafele (`"""""`).
 
-De principiu folosim subsecțiuni pentru a agrega activități (tutoariale, exerciții, întrebări) din același registru și subsubsecțiuni pentru fiecare idee de activitate. Dacă obiectivul de activitate are mai multe subpuncte, se pot folosi paragrafe.
+De principiu folosim subsecțiuni pentru a agrega activități (tutoriale, exerciții, întrebări) din același registru și subsubsecțiuni pentru fiecare idee de activitate. Dacă obiectivul de activitate are mai multe subpuncte, se pot folosi paragrafe.
 
 Două exemple de formatare:
 1. Secțiunea `Rularea aplicațiilor` are subsecțiunea `1. Aplicații și procese` care agregă activități care se referă la procese. Subsubsecțiunea `b. Afișarea proceselor după anumite atribute` este activitatea efectivă. Aceasta este cuprinsă dintr-un scurt breviar despre atributele unui proces, un tutorial / demo și două exerciții (de făcut de cititor). Exercițiile se găsesc în paragrafele `Selectarea proceselor după procesul părinte` și `Selectarea proceselor care aparțin unui utilizator`.
