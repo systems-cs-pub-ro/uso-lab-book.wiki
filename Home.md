@@ -38,6 +38,42 @@ Două exemple de formatare:
 1. Secțiunea `Rularea aplicațiilor` are subsecțiunea `1. Aplicații și procese` care agregă activități care se referă la procese. Subsubsecțiunea `b. Afișarea proceselor după anumite atribute` este activitatea efectivă. Aceasta este cuprinsă dintr-un scurt breviar despre atributele unui proces, un tutorial / demo și două exerciții (de făcut de cititor). Exercițiile se găsesc în paragrafele `Selectarea proceselor după procesul părinte` și `Selectarea proceselor care aparțin unui utilizator`.
 2. Secțiunea `Folosirea eficientă a browserului` are subsecțiunea `1. Scurtături de tastatură` care agregă activități care se referă la scurtături de tastatură în folosirea browserului. Subsubsecțiunea `c. Navigarea taburilor deschise` este activitatea efectivă. Aceasta conține tutoriale de navigare între taburi diferite ale browserului. Nefiind exerciții, subsecțiunea nu conține paragrafe.
 
+## Structurarea și exprimarea conținutului
+
+Folosim principiul *less is more*. Nu dezvoltăm ideile mai mult decât este cazul, intrăm cât mai repede în pâine, la exemple concrete de folosire a unei aplicații GUI sau a unui utilitar CLI. O (sub)secțiune va fi cuprinsă din:
+
+1. prezentare succintă a conceptului, nevoii, problemei
+2. un sumar al obiectivului secțiunii, ce va fi prezentat în secțiune care duce la înțelegerea conceptului sau rezolvarea problemei
+3. tutoriale și exemple concrete de folosire a aplicațiilor / utilitarelor
+4. exerciții cu aplicațiile / utilitarele de mai sus; exercițiile pot fi presărate printre exemple, nu trebuie să fie la final
+5. un eventual sumar de comenzi, bune practici
+
+La începutul unei (sub)secțiuni vom prezenta, în cât mai puține cuvinte, nevoia, problema, motivul, contextul. Răspundem la întrebări care încep cu "De ce?": "De ce e important să știm asta?", "De ce există această problemă?", "De ce dorim să o rezolvăm?", "De ce dorim să facem așa și nu altfel?", "De ce se întâmplă lucrurile așa și nu altfel?". După prezentarea contextului vom prezenta, din nou în cât mai puține cuvinte, obiectivul, unde vom ajunge, vom da răspunsul la întrebarea "Unde vrem să ajungem în această secțiune?" ("Ce vrem să atingem?"). Obiectivul este, evident, derivat din context / nevoie. Prezentăm nevoia / contextul și obiectivul prin situații concrete, reale / realiste; nu la modul "asta poate fi util, vedeți voi unde".
+
+În (sub)secțiunile care prezintă un scenariu care cuprinde mai mulți pași care se vor întinde pe mai multe subsecțiuni, facem la început o sumarizare a pașilor. Ca să fie clar cititorului ce va face, pe ce drum va merge. Să nu fie surprins cititorul când întâlnește un pas și să nu-l lege de "the bigger picture".
+
+Tutorialele și exemplele sunt partea centrală a (sub)secțiunii. Exprimarea va fi la persoana I plural ("edităm", "creăm", "parcurgem", "instalăm"), însemnând că cititorul este "dus de mânuță" prin fiecare tutorial și exemplu și trebuie să execute pașii de acolo. Orice concept sau nevoie sau comandă introdusă trebuie să aibă tutoriale și exemple de utilizare.
+
+Exemplele, la fel ca exercițiile, vor prezenta situații realiste de utilizare a aplicațiilor / comenzilor. Dacă nu se poate altfel, spunem explicit că acest exemplu / exercițiu este didactic, pentru că o situație realistă este complicat de înțeles sau simulat.
+
+Atunci când se prezintă o situație într-un exemplu, tutorial, mergem de la specific la general, de la concret la abstract. Întâi prezentăm un exemplu efectiv de folosire a unei aplicații sau a unui utilitar apoi prezentăm pe larg conceptul din spate. Ca cititorul să fi rulat ceva, să fi văzut ceva concret, să aibă ceva de care să se lege. Adică, în cazul unui exemplu / tutorial, vom urma secvența:
+
+1. spunem ce vrem să facem
+2. prezentăm aplicația / comanda cu care facem
+3. detaliem ce am făcut, de ce este acesta modul de folosire, care sunt alte moduri
+
+Adică spunem: "Ca să facem X, rulăm comanda Y ca mai jos: ... exemplu-efectiv-de-rulare-comanda ... În outputul de mai sus ..."
+
+Nu prezentăm sintaxă de comenzi sau aspecte de anatomie (cum este construită o aplicație, ce se întâmplă în spate) decât dacă acest lucru este util cititorului pentru a înțelege nevoia / conceptul. Sintaxa este documentată în documentația oficială (manual, Internet), nu o prezentăm noi. Noi insistăm pe exemple reale / realiste și pe scenarii concrete de folosire a aplicațiilor / comenzilor.
+
+Dacă o (sub)secțiune prezintă un scenariu cu mai mulți pași, care au fost detaliat exemplificați, atunci va mai fi un exemplu ("dus de mânuță") în care se va trece pe repede înainte prin aceeași pași, acum deja cunoscuți, pentru a asigura înțelegerea lor.
+
+Exercițiile sunt pentru aprofundarea conceptelor și bunelor practici din exemple. Primul/Primele exerciții din partea de exerciții trebuie să fie repetări ale exemplelor; adică faci ce ai făcut și în exemplu (cu alți parametri), dar de unul singur. Repetări ale exemplelor înseamnă că nu există nici un nivel suplimentar de dificultate, nici un parametru sau variabilă nouă a scenariului; este scenariu identic, dar cu alte valori ale variabilelor / parametrilor scenariului. După primul / primele exerciții de repetare, pot fi și exerciții cu care aduc parametri / variabile noi în scenariu. La exerciții folosim persoana a II-a plural ("editați", "creați", "parcurgeți", "instalați").
+
+În exemple, tutoriale și exerciții folosim nume realiste pentru fișiere, arhive, repository-uri, utilizatori. Nu folosim nume precum "my-file.txt", "test-user" sau "first-repo".
+
+Atunci când este nevoie de explicații suplimentare sau clarificări folosim note (`note`, `warning`, `important`, `admonition`) sau folosim note de subsol (*footnotes*). Dacă explicațiile ar rupe din fluxul curent și / sau nu sunt atât de relevante pentru cititor, le trecem ca note de subsol. Dacă explicațiile sunt atunci utile cititorului, le trecem ca note. Dacă sunt utile dar nu atunci, le putem trece într-o (sub)secțiune de bune practici sau "Alte scenarii" sau "Extra" la final.
+
 ## Limba română și limba engleză
 
 Nu suntem absurzi în folosirea limbii române. Acolo unde nu avem un echivalent, sau avem un echivalent forțat, folosim limba română. Folosim wireless, firewall, target, repository, commit, pull request, branch, browser, nu folosim zid de foc, depozit, cerere de tragere, ramură, navigator sau alte minuni. Acolo unde se poate folosim limba română: putem folosi fără fir în loc de wireless, dar aș lăsa loc pentru ambele; la fel nucleu și kernel. Dar compilator, nu compiler, regulă nu rule, adresă IP nu IP address, client web nu web client.
