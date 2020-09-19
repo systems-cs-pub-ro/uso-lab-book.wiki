@@ -32,7 +32,7 @@ Nu facem în editor limitarea numărului de caractere ale unei linii. Fiecare pr
 
 Subsecțiunile (`-----`) le vom numerota cu numere urmate de punct. De exemplu: `1. Pornirea unei aplicații`, `2. Repornirea unei aplicații`, `3. Închiderea unei aplicații`. Subsubsecțiunile (`^^^^^`) le vom numerota cu litere urmate de punct. De exemplu `a. Pornirea unei aplicații în mediul grafic`, `b. Pornirea unei aplicații în linia de comandă`, `c. Pornirea unei aplicații în background`. Nu numerotăm secțiunile (`=====`) sau paragrafele (`"""""`).
 
- De principiu folosim subsecțiuni pentru a agrega activități (tutoariale, exerciții, întrebări) din același registru și subsubsecțiuni pentru fiecare idee de activitate. Dacă obiectivul de activitate are mai multe subpuncte, se pot folosi paragrafe.
+De principiu folosim subsecțiuni pentru a agrega activități (tutoariale, exerciții, întrebări) din același registru și subsubsecțiuni pentru fiecare idee de activitate. Dacă obiectivul de activitate are mai multe subpuncte, se pot folosi paragrafe.
 
 Două exemple de formatare:
 1. Secțiunea `Rularea aplicațiilor` are subsecțiunea `1. Aplicații și procese` care agregă activități care se referă la procese. Subsubsecțiunea `b. Afișarea proceselor după anumite atribute` este activitatea efectivă. Aceasta este cuprinsă dintr-un scurt breviar despre atributele unui proces, un tutorial / demo și două exerciții (de făcut de cititor). Exercițiile se găsesc în paragrafele `Selectarea proceselor după procesul părinte` și `Selectarea proceselor care aparțin unui utilizator`.
