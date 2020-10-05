@@ -33,3 +33,25 @@ Instalezi [ffmpeg](https://superuser.com/questions/624561/install-ffmpeg-on-os-x
 Exemplu de folosire:
 
 `ffmpeg -i ~/Desktop/Screen\ Recording\ 2020-09-17\ at\ 17.11.57.mov -vf "scale=min(iw\,600):-1" -pix_fmt rgb24 -r 10 -f gif - | gifsicle --optimize=3 --delay=7 --colors 128 > output.gif`
+
+### Conversie dintr-un format de document / markdown în alt format
+
+Folosim [pandoc](https://pandoc.org/).
+
+Se instalează simplu:
+```
+$ sudo apt install pandoc
+```
+
+Are multe formate de intrare și mai multe de ieșire:
+```
+$ pandoc --list-input-formats | wc -l
+22
+$ pandoc --list-output-formats | wc -l
+41
+```
+
+Ca să convertim, de exemplu din format RST în Dokuwiki folosim:
+```
+$ pandoc -f rst -t dokuwiki chapters/app-install/install.rst > install.wiki
+```
