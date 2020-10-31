@@ -22,6 +22,8 @@ Să începem cu formă de substantiv din verb articulat titlurile exercițiilor 
 
 Să evităm folosirea bulleturilor. Să fie literale (fraze, paragrafe) enunțurile și explicațiile exercițiilor.
 
+Să evităm folosirea "ei / ele / el / ea" pentru subiecte non-umane. Preferăm folosirea "aceștia / acestea / acesta / aceasta". La fel, în loc de "lui / ei / lor", preferăm "său / sa / sale".
+
 Începem o activitate cu descrierea obiectivului. Să fie clar cititorului la ce este utilă activitatea, unde vrem să ajungem.
 
 Folosim persoana 1 plural pentru tutoriale și activități care intră în categoria "ținut de mânuță": "descărcam aplicația", "testăm conectivitatea", "compilăm programul". Folosim persoana a 2-a plural pentru exerciții și activități care trebuie să fie făcute de cititor individual, fără a fi "ținut de mânuță": "instalați aplicați", "realizați conectivitatea", "compilați programul".
