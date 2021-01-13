@@ -26,7 +26,7 @@ Adică să nu fie alb, ci să fie transparent.
 
 ### [macOS] Creare video tutorial sub formă de GIF
 
-`Cmf+Shift+5`, selectezi bucata de ecran pe care vrei s-o înregistrezi, dai record, îți faci treaba, stop, se salvează unde ți se salvează ție screenshoturile de obicei. Rezultatul va fi un fișier cu extensia `.mov`.
+`Cmd+Shift+5`, selectezi bucata de ecran pe care vrei s-o înregistrezi, dai record, îți faci treaba, stop, se salvează unde ți se salvează ție screenshoturile de obicei. Rezultatul va fi un fișier cu extensia `.mov`.
 
 Instalezi [ffmpeg](https://superuser.com/questions/624561/install-ffmpeg-on-os-x) și [gifsicle](http://macappstore.org/gifsicle/).
 
