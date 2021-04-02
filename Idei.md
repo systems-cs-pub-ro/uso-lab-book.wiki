@@ -55,3 +55,10 @@ Ca să convertim, de exemplu din format RST în Dokuwiki folosim:
 ```
 $ pandoc -f rst -t dokuwiki chapters/app-install/install.rst > install.wiki
 ```
+
+## Scripting și one-linere
+
+Ca să afișam branch-ul repository-urilor dintr-un director:
+```
+razvan@yggdrasil:~/.../unicore/unikraft-my/libs$ for i in *; do pushd "$i" > /dev/null; echo -n "$i: "; git status | head -1 ; popd > /dev/null; done
+```
