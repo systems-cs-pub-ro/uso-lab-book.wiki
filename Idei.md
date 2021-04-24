@@ -63,6 +63,6 @@ Ca să afișam branch-ul repository-urilor dintr-un director:
 razvan@yggdrasil:~/.../unicore/unikraft-my/libs$ for i in *; do pushd "$i" > /dev/null; echo -n "$i: "; git status | head -1 ; popd > /dev/null; done
 ```
 
-## Makefile:
+## Makefile
 
 [Practical Makefiles, by example](http://nuclear.mutantstargoat.com/articles/make/)
